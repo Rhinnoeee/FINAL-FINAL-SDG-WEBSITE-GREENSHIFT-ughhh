@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🌱 Grow Your Tree – GreenShift</title>
+  <meta name="description" content="Care for a seedling with water and sunlight to grow it into a full tree. Learn, play, and take action with GreenShift." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="theme-color" content="#0f766e">
+  <style>
+    body { font-family: 'Inter', system-ui; background-color: #f9fafb; color: #1f2937; }
+    .bar { height: 1.5rem; background-color: #14b8a6; width: 0%; border-radius: 0.375rem; transition: width 0.3s; }
+    .bar.sun { background-color: #facc15; }
+  </style>
+</head>
+<body class="bg-gray-50">
+
+  <header class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <a href="#" class="flex items-center gap-3 text-teal-700 font-semibold text-lg">
+      GreenShift | Be The Change. Start Now.
+    </a>
+    <nav class="hidden md:flex gap-6 items-center text-sm text-gray-700">
+      <a href="Landing Page.html" class="hover:underline">About</a>
+      <a href="Landing Page.html" class="hover:underline">Projects</a>
+      <a href="Landing Page.html" class="hover:underline">Impact</a>
+      <a href="Landing Page.html" class="hover:underline">Get Involved</a>
+      <a href="Landing Page.html" class="hover:underline">Quiz</a>
+      <a href="Landing Page.html" class="hover:underline">Game Corner</a>
+      <a href="Landing Page.html" class="px-4 py-2 bg-teal-600 text-white rounded-md shadow-sm hover:opacity-95">Donate</a>
+    </nav>
+    <button id="mobileMenuBtn" class="md:hidden">
+      <svg width="28" height="28" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+
+  <section class="max-w-4xl mx-auto px-6 py-12 text-center">
+    <h1 class="text-4xl font-extrabold">🌱 Grow Your Tree</h1>
+    <p class="mt-2 text-gray-600">Give water 💧 and sunlight ☀️ to help your tree grow from seed → fully grown tree!</p>
+  </section>
+
+  <main class="max-w-2xl mx-auto px-6 py-6 bg-white shadow-md rounded-xl">
+
+    <div class="relative w-full h-40 flex justify-center items-end mb-6">
+  <div id="tree-stage" class="text-6xl" aria-label="Tree stage">🌰</div>
+</div>
+
+
+    <div class="space-y-4 mb-6">
+      <div>
+        <label for="water-bar" class="font-medium">Water:</label>
+        <div class="w-full bg-gray-200 rounded-full h-6 mt-1">
+          <div id="water-bar" class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+        </div>
+      </div>
+      <div>
+        <label for="sun-bar" class="font-medium">Sunlight:</label>
+        <div class="w-full bg-gray-200 rounded-full h-6 mt-1">
+          <div id="sun-bar" class="bar sun" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="flex justify-center gap-6 mb-4">
+      <button id="water-btn" class="px-6 py-2 bg-teal-600 text-white rounded-lg shadow hover:opacity-95">💧 Water</button>
+      <button id="sun-btn" class="px-6 py-2 bg-yellow-400 text-white rounded-lg shadow hover:opacity-95">☀️ Sunlight</button>
+    </div>
+
+  
+    <div class="flex justify-center mt-4">
+      <button id="restart-btn" class="px-6 py-2 bg-gray-500 text-white rounded-lg shadow hover:opacity-95">🔄 Restart</button>
+    </div>
+
+    <p id="message" class="text-center text-gray-700 font-medium mt-4">Your tree is a seed. Give it some care!</p>
+  </main><br><br><br><br><br><br><br><br>
+
+  <footer class="bg-gray-900 text-gray-200 py-6 mt-12 text-center">
+    Made for GreenShift – Climate Action
+  </footer>
+
+  <script src="growyourtree.js"></script>
+
+</body>
+</html>

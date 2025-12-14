@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GreenShift | Game Corner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <meta name="theme-color" content="#0f766e">
+</head>
+<body class="font-['Inter'] bg-gray-50 text-gray-800">
+
+
+  <header class="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3 text-teal-600">
+      <div class="text-3xl"></div>
+      <div>
+        <div class="font-semibold text-lg">GreenShift</div>
+        <div class="text-xs text-gray-500">Be the Change. Start Now.</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex gap-6 items-center text-sm text-gray-700">
+      <a href="Landing Page.html" class="hover:underline">About</a>
+      <a href="Landing Page.html" class="hover:underline">Projects</a>
+      <a href="Landing Page.html" class="hover:underline">Impact</a>
+      <a href="Landing Page.html" class="hover:underline">Get Involved</a>
+      <a href="Landing Page.html" class="hover:underline">Quiz</a>
+      <a href="#game-corner" class="hover:underline">Game Corner</a>
+      <a href="Landing Page.html" class="px-4 py-2 bg-teal-600 text-white rounded-md shadow-sm hover:opacity-95">Donate</a>
+      
+    </nav>
+    <button id="mobileMenuBtn" class="md:hidden" aria-label="Open menu">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/></svg>
+    </button>
+  </header>
+
+
+  <section class="bg-gradient-to-r from-teal-50 to-white py-16">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-10 items-center">
+      <div class="space-y-6">
+        <p class="uppercase text-sm font-semibold text-teal-700">Game Corner</p>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Eco Invaders: Defend the Planet</h1>
+        <p class="text-gray-600 max-w-xl">Use ← → to move and Space to shoot. Test your skills and learn while having fun!</p>
+        <a href="#game-corner" class="inline-flex items-center gap-3 px-6 py-3 rounded-lg bg-teal-600 text-white font-semibold shadow-md hover:opacity-95">Start Playing</a>
+      </div>
+      <div class="relative">
+        <img src="https://i.pinimg.com/1200x/3d/64/38/3d6438338c9212c0570d76d5169e1790.jpg" alt="Game illustration" class="w-full h-72 object-cover md:h-96 rounded-2xl shadow-xl">
+      </div>
+    </div>
+  </section>
+
+
+  <section id="game-corner" class="py-12 bg-white">
+    <div class="max-w-2xl mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6">🌍 Eco Invaders</h2>
+      <p class="text-gray-600 mb-6">Defend the planet from pollution invaders. Classic arcade-style fun for all ages!</p>
+      
+      <div class="bg-white p-6 rounded-xl shadow-lg">
+        <div class="meta mb-2">Time left: <span id="time">--</span> &nbsp;&nbsp; Score: <span id="score">0</span></div>
+        <canvas id="game" width="480" height="560" class="mx-auto border rounded-lg"></canvas>
+        <div class="mt-4 flex justify-center gap-4 items-center">
+          <button class="px-6 py-2 bg-teal-600 text-white rounded shadow hover:opacity-95" id="startBtn">Start Game</button>
+          <button class="px-4 py-2 bg-gray-200 rounded shadow hover:bg-gray-300" id="restartBtn">Restart</button>
+          <div class="ml-6">Lives: <span id="lives">3</span></div>
+        </div>
+        <div id="message" class="mt-4 font-bold text-green-900">Good luck!</div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="bg-gray-900 text-gray-200 py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      © <span id="year"></span> GreenShift | Be the Change. Start Now.
+    </div>
+  </footer>
+
+  <script src="Invader Game.js"></script>
+</body>
+</html>

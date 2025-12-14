@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  font-family: Poppins, sans-serif;
+  background: #e3f6ff;
+  color: #03334a;
+}
+
+nav {
+  background: #046f8c;
+  padding: 15px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.logo span {
+  color: #aaf0ff;
+}
+
+.content {
+  max-width: 850px;
+  margin: auto;
+  padding: 20px;
+}
+
+.content img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.like-btn {
+  background: #058bb8;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.like-btn:hover {
+  background: #046f8c;
+}
+
+.quiz, .comment-section {
+  background: white;
+  padding: 18px;
+  border-radius: 10px;
+  margin-top: 20px;
+  box-shadow: 0 3px 7px rgba(0,0,0,0.1);
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  background: #046f8c;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #046f8c;
+  color: white;
+  margin-top: 25px;
+}
+/* ABOUT PAGE STYLES */
+h1, h2 {
+  color: #03334a;
+  margin-top: 25px;
+}
+
+.content img {
+  margin: 20px 0;
+  border-radius: 12px;
+}
+
+.active {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.quiz h2 {
+  margin-bottom: 10px;
+}

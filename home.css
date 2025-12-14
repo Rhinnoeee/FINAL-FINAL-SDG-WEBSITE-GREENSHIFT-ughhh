@@ -1,0 +1,115 @@
+/* GLOBAL PAGE THEME */
+body {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    background: #e3f6ff;
+    color: #03334a;
+}
+
+/* NAVIGATION BAR */
+nav {
+    background: #046f8c;
+    padding: 15px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.logo span {
+    color: #aaf0ff;
+}
+
+/* MAIN CONTENT WRAPPER */
+.content {
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
+}
+
+.content img {
+    width: 100%;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+/* BUTTON STYLES (Eco Clicker style) */
+.like-btn, #leaf-button {
+    background: #058bb8;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.like-btn:hover, #leaf-button:hover {
+    background: #046f8c;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #046f8c;
+    color: white;
+    margin-top: 25px;
+}
+
+/* GAME PAGE EXTRAS */
+#start-game {
+    margin-top: 10px;
+}
+
+/* GAME MENU STYLING */
+.game-menu {
+    max-width: 900px;
+    margin: 2rem auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.game-card {
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-decoration: none;
+    color: #053b0b;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.game-card img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.game-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.coming-soon {
+    opacity: 0.5;
+}
+.game-emoji {
+    font-size: 60px;
+    margin-bottom: 15px;
+}

@@ -1,0 +1,138 @@
+:root {
+  --brand-dark: #046f8c;
+  --brand: #058bb8;
+  --background: #e3f6ff;
+  --card: #ffffff;
+  --text-dark: #03334a;
+  --accent: #aaf0ff;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: var(--background);
+  color: var(--text-dark);
+}
+
+.topbar {
+  background: var(--brand-dark);
+  color: #fff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.brand img {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.1);
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+nav a {
+  margin-left: 22px;
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+main {
+  max-width: 850px;
+  margin: 36px auto;
+  padding: 20px;
+}
+
+.title {
+  font-size: 32px;
+  color: var(--text-dark);
+  font-weight: 800;
+}
+
+.subtitle {
+  color: var(--text-dark);
+  margin-bottom: 18px;
+}
+
+.card {
+  background: var(--card);
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 3px 7px rgba(0,0,0,0.1);
+  text-align: center;
+  margin-top: 20px;
+}
+
+.game-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+canvas {
+  background: linear-gradient(#58c1ff, #046f8c);
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: inset 0 -8px 0 rgba(0,0,0,0.08);
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 15px;
+  background: var(--brand);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: var(--brand-dark);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.small {
+  padding: 6px 10px;
+}
+
+footer {
+  margin-top: 25px;
+  background: var(--brand-dark);
+  color: white;
+  padding: 15px 0;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  canvas {
+    width: 320px;
+    height: 420px;
+  }
+}
+ 

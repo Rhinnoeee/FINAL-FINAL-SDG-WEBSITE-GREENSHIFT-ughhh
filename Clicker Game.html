@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Eco Clicker Game – GreenShift</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Play the GreenShift Eco Clicker Game — click as many leaves as possible in 10 seconds and learn about climate action.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --brand: #0f766e;
+      --accent: #06b6d4;
+    }
+    .hero-bg {
+      background-image: radial-gradient(circle at 10% 10%, rgba(6,182,212,0.12), transparent 10%),
+                        linear-gradient(180deg, rgba(15,118,110,0.06), transparent 50%);
+    }
+    .glass {
+      backdrop-filter: blur(6px);
+      background-color: rgba(255,255,255,0.6);
+    }
+  </style>
+</head>
+<body class="font-['Inter'],system-ui bg-gray-50 text-gray-800 leading-relaxed">
+
+
+  <header class="hero-bg glass max-w-7xl mx-auto px-6 py-6 flex items-center justify-between rounded-xl shadow-md">
+    <a href="#" class="flex items-center gap-3 text-brand-600">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" class="text-teal-600">
+        <rect width="24" height="24" rx="6" fill="currentColor"/>
+      </svg>
+      <div>
+        <div class="font-semibold text-lg">GreenShift</div>
+        <div class="text-xs text-gray-500">Be the Change. Start Now.</div>
+      </div>
+    </a>
+    <nav class="hidden md:flex gap-6 items-center text-sm text-gray-700">
+      <a href="Landing Page.html" class="hover:underline">Home</a>
+      <a href="#about" class="hover:underline">About</a>
+      <a href="#projects" class="hover:underline">Projects</a>
+      <a href="#impact" class="hover:underline">Impact</a>
+      <a href="#get-involved" class="hover:underline">Get Involved</a>
+      <a href="#game-corner" class="hover:underline">Game Corner</a>
+      <a href="#contact" class="px-4 py-2 bg-teal-600 text-white rounded-md shadow-sm hover:opacity-95">Donate</a>
+    </nav>
+    <button id="mobileMenuBtn" class="md:hidden" aria-label="Open menu">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+        <path d="M4 6h16M4 12h16M4 18h16" stroke="#374151" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </header>
+
+
+  <section class="hero-bg py-16">
+    <div class="max-w-7xl mx-auto px-6 grid gap-10 md:grid-cols-2 items-center">
+      <div class="space-y-6">
+        <p class="uppercase text-sm font-semibold text-teal-700">Game Corner · Eco Clicker</p>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Eco Clicker Game Challenge</h1>
+        <p class="text-gray-600 max-w-xl">Click the leaf 🍃 as fast as you can in 10 seconds and try to beat your best score!</p>
+      </div>
+      <div class="relative">
+        <div class="rounded-2xl overflow-hidden shadow-xl">
+          <img src="https://i.pinimg.com/736x/46/2c/e2/462ce22991e8ac07c09610c8228b3fed.jpg" alt="Eco Clicker Game" class="w-full h-72 object-cover md:h-96">
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="game-corner" class="bg-white py-12">
+    <div class="max-w-2xl mx-auto px-6 text-center space-y-6">
+      <p class="text-gray-700">Click the leaf 🍃 as fast as you can in 10 seconds!</p>
+
+      <div class="space-y-4">
+        <p><strong>Time left:</strong> <span id="time-left">0</span> seconds</p>
+        <p><strong>Score:</strong> <span id="game-score">0</span></p>
+        <p><strong>Best:</strong> <span id="best-score">0</span></p>
+
+        <button id="leaf-button" class="text-5xl px-6 py-6 bg-teal-100 rounded-full hover:bg-teal-200 transition" disabled>🍃</button>
+      </div>
+
+      <div class="flex gap-4 justify-center mt-4">
+        <button id="start-game" class="px-6 py-3 bg-teal-600 text-white rounded-lg shadow hover:opacity-95">Start Game</button>
+        <button id="stop-game" class="px-6 py-3 border border-teal-600 text-teal-600 rounded-lg shadow hover:bg-teal-50" disabled>Stop</button>
+      </div>
+
+      <p id="game-result" class="mt-4 font-bold text-lg"></p>
+    </div>
+  </section>
+
+
+  <footer class="bg-gray-900 text-gray-200 py-8">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+      <p>Made for GreenShift – Climate Action</p>
+    </div>
+  </footer>
+
+
+  <script src="Clicker Game.js"></script>
+
+</body>
+</html>
